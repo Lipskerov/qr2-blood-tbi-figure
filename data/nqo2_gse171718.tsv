@@ -1,0 +1,10 @@
+sample_id	gsm	title	characteristics	nqo2_log2_cpm
+1712A-CN-201	GSM5231353	1712A-CN-201	tissue: Whole blood | treatment: fracture concomitated with TIB patients	6.002238312867944
+1712A-CN-202	GSM5231354	1712A-CN-202	tissue: Whole blood | treatment: fracture concomitated with TIB patients	6.128532925524004
+1712A-CN-203	GSM5231355	1712A-CN-203	tissue: Whole blood | treatment: fracture concomitated with TIB patients	7.034692623001717
+1712A-CN-204	GSM5231356	1712A-CN-204	tissue: Whole blood | treatment: fracture only patients	5.515405118651908
+1712A-CN-205	GSM5231357	1712A-CN-205	tissue: Whole blood | treatment: fracture only patients	6.247784646406726
+1712A-CN-206	GSM5231358	1712A-CN-206	tissue: Whole blood | treatment: fracture only patients	6.5999513014527205
+1712A-CN-207	GSM5231359	1712A-CN-207	tissue: Whole blood | treatment: healthy controls	5.626435316079239
+1712A-CN-208	GSM5231360	1712A-CN-208	tissue: Whole blood | treatment: healthy controls	6.013548211166534
+1712A-CN-209	GSM5231361	1712A-CN-209	tissue: Whole blood | treatment: healthy controls	5.439994732544672

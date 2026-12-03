@@ -1,0 +1,30 @@
+sample_id	gsm	title	characteristics	nqo2_log2_cpm
+GSM5824078	GSM5824078	Blast1	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 39 | Sex: Male | race: White/Caucasian	6.546878206939813
+GSM5824079	GSM5824079	Blast2	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 52 | Sex: Male | race: White/Caucasian	5.493274673750398
+GSM5824080	GSM5824080	Blast3	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 45 | Sex: Male | race: Asian	5.913245093019565
+GSM5824081	GSM5824081	Blast4	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 26 | Sex: Male | race: White/Caucasian	5.550809640365295
+GSM5824082	GSM5824082	Blast5	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 35 | Sex: Male | race: White/Caucasian	5.371650432169975
+GSM5824083	GSM5824083	Blast6	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 41 | Sex: Male | race: White/Caucasian	5.462785360160804
+GSM5824084	GSM5824084	Blast7	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 45 | Sex: Male | race: American Indian	6.549420821583694
+GSM5824085	GSM5824085	Blast8	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 36 | Sex: Male | race: White/Caucasian	5.867467236028151
+GSM5824086	GSM5824086	Blast9	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 45 | Sex: Male | race: White/Caucasian	5.47382829991079
+GSM5824087	GSM5824087	Blast10	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 28 | Sex: Male | race: White/Caucasian	5.823977976855261
+GSM5824088	GSM5824088	Blast11	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 49 | Sex: Male | race: White/Caucasian	6.473987603717409
+GSM5824089	GSM5824089	Blast12	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 39 | Sex: Male | race: White/Caucasian	5.946456512612141
+GSM5824090	GSM5824090	Blast13	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 52 | Sex: Male | race: White/Caucasian	6.347014425684967
+GSM5824091	GSM5824091	Blast14	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 45 | Sex: Male | race: White/Caucasian	6.863756117299
+GSM5824092	GSM5824092	Blast15	disease states: Blast | tissue: Blood | cell type: Whole blood | age: 26 | Sex: Male | race: White/Caucasian	6.246520308210824
+GSM5824093	GSM5824093	Control1	disease states: Control | tissue: Blood | cell type: Whole blood | age: 28 | Sex: Male | race: White/Caucasian	5.449919567155142
+GSM5824094	GSM5824094	Control2	disease states: Control | tissue: Blood | cell type: Whole blood | age: 34 | Sex: Male | race: White/Caucasian	5.191895624286986
+GSM5824095	GSM5824095	Control3	disease states: Control | tissue: Blood | cell type: Whole blood | age: 40 | Sex: Male | race: White/Caucasian	4.918861846241382
+GSM5824096	GSM5824096	Control4	disease states: Control | tissue: Blood | cell type: Whole blood | age: 43 | Sex: Male | race: White/Caucasian	5.337436555506484
+GSM5824097	GSM5824097	Control5	disease states: Control | tissue: Blood | cell type: Whole blood | age: 53 | Sex: Male | race: White/Caucasian	6.159824432931798
+GSM5824098	GSM5824098	Control6	disease states: Control | tissue: Blood | cell type: Whole blood | age: 30 | Sex: Male | race: African American	5.42184412211372
+GSM5824099	GSM5824099	Control7	disease states: Control | tissue: Blood | cell type: Whole blood | age: 43 | Sex: Male | race: White/Caucasian	6.177264880757338
+GSM5824100	GSM5824100	Control8	disease states: Control | tissue: Blood | cell type: Whole blood | age: 42 | Sex: Male | race: White/Caucasian	5.033192151580536
+GSM5824101	GSM5824101	Control9	disease states: Control | tissue: Blood | cell type: Whole blood | age: 33 | Sex: Male | race: White/Caucasian	6.175645401720252
+GSM5824102	GSM5824102	Control10	disease states: Control | tissue: Blood | cell type: Whole blood | age: 39 | Sex: Male | race: White/Caucasian	5.168707398083556
+GSM5824103	GSM5824103	Control11	disease states: Control | tissue: Blood | cell type: Whole blood | age: not collected | Sex: not collected | race: N/A	5.287424424723331
+GSM5824104	GSM5824104	Control12	disease states: Control | tissue: Blood | cell type: Whole blood | age: 51 | Sex: Male | race: White/Caucasian	5.952288153793657
+GSM5824105	GSM5824105	Control13	disease states: Control | tissue: Blood | cell type: Whole blood | age: 40 | Sex: Male | race: Asian	3.2181588987337486
+GSM5824106	GSM5824106	Control14	disease states: Control | tissue: Blood | cell type: Whole blood | age: 27 | Sex: Male | race: White/Caucasian	6.1251971383446255

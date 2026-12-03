@@ -1,0 +1,17 @@
+gsm	title	characteristics	nqo2_clstr_189027_57_18	nqo2_clstr_2845_8735_10
+GSM6943813	Mi1_Mild TBI, replicate 1	tissue: whole blood | gender: F | age: 48 | condition: traumatic brain injury	6.14488362	3.911634303
+GSM6943814	Mi2_Mild TBI, replicate_2	tissue: whole blood | gender: M | age: 28 | condition: traumatic brain injury	6.676867132	4.606447215
+GSM6943815	Mi3_Mild TBI, replicate_3	tissue: whole blood | gender: M | age: 41 | condition: traumatic brain injury	5.914285694	3.769148735
+GSM6943816	Mi4_Mild TBI, replicate_4	tissue: whole blood | gender: F | age: 47 | condition: traumatic brain injury	6.264700173	2.501117386
+GSM6943817	Mo1_Moderate TBI, replicate_1	tissue: whole blood | gender: F | age: 29 | condition: traumatic brain injury	7.430008241	5.461949482
+GSM6943818	Mo2_Moderate TBI, replicate_2	tissue: whole blood | gender: F | age: 49 | condition: traumatic brain injury	6.846603322	5.115285034
+GSM6943819	Mo3_Moderate TBI, replicate_3	tissue: whole blood | gender: M | age: 29 | condition: traumatic brain injury	7.380881779	5.750664616
+GSM6943820	Mo4_Moderate TBI, replicate_4	tissue: whole blood | gender: M | age: 50 | condition: traumatic brain injury	7.148154999	5.420893347
+GSM6943821	Se1_Severe TBI, replicate_1	tissue: whole blood | gender: M | age: 23 | condition: traumatic brain injury	7.905688855	5.436660728
+GSM6943822	Se2_Severe TBI, replicate_2	tissue: whole blood | gender: F | age: 43 | condition: traumatic brain injury	7.705713818	4.355261786
+GSM6943823	Se3_Severe TBI, replicate_3	tissue: whole blood | gender: F | age: 44 | condition: traumatic brain injury	8.70673188	7.11400699
+GSM6943824	Se4_Severe TBI, replicate_4	tissue: whole blood | gender: M | age: 60 | condition: traumatic brain injury	9.072676016	6.206469153
+GSM6943825	Co1_Control, replicate_1	tissue: whole blood | gender: M | age: 40 | condition: healthy control	6.683550696	3.749980338
+GSM6943826	Co2_Control, replicate_2	tissue: whole blood | gender: F | age: 46 | condition: healthy control	6.065238876	4.192268301
+GSM6943827	Co3_Control, replicate_3	tissue: whole blood | gender: F | age: 50 | condition: healthy control	7.330970132	3.411352056
+GSM6943828	Co4_Control, replicate_4	tissue: whole blood | gender: M | age: 45 | condition: healthy control	6.588668932	4.635360198

@@ -1,0 +1,38 @@
+dataset	contrast	n_case	n_control	fold	ci_lo	ci_hi	p	test	note
+SWAT plasma (Zenodo 14757173)	4 h v own 0 h, paired	134	134	1.17581	1.11935	1.23511	1.41038e-09	paired t	103 of 134 rose
+SWAT plasma (Zenodo 14757173)	24 h v own 0 h, paired	134	134	1.86544	1.70632	2.0394	1.61343e-27	paired t	116 of 134 rose
+SWAT plasma (Zenodo 14757173)	0 h v donors	134	20	1.63726	1.43219	1.8717	3.94572e-06	Mann-Whitney U	interval is t-based
+SWAT plasma (Zenodo 14757173)	4 h v donors	134	20	1.9251	1.67558	2.21178	1.25668e-08	Mann-Whitney U	interval is t-based
+SWAT plasma (Zenodo 14757173)	24 h v donors	134	20	3.05421	2.65491	3.51357	1.49907e-11	Mann-Whitney U	interval is t-based
+GSE69063 adult head trauma	T0 v healthy	9	12	1.80561	1.43366	2.27407	4.5518e-05	Welch t	
+GSE69063 adult head trauma	T0 v healthy, unadjusted (HC3)	9	12	1.80561	1.44023	2.26369	3.01799e-07	OLS, HC3	
+GSE69063 adult head trauma	T0 v healthy, neutrophil-score adjusted	9	12	1.6904	1.28163	2.22956	0.000201832	OLS, HC3	
+GSE69063 adult head trauma	T1 v healthy	10	12	1.81053	1.4735	2.22464	7.14749e-06	Welch t	
+GSE69063 adult head trauma	T1 v healthy, unadjusted (HC3)	10	12	1.81053	1.47791	2.21801	9.943e-09	OLS, HC3	
+GSE69063 adult head trauma	T1 v healthy, neutrophil-score adjusted	10	12	1.62303	1.3407	1.96481	6.80013e-07	OLS, HC3	
+GSE69063 adult head trauma	T2 v healthy	11	12	2.08308	1.76036	2.46496	8.19754e-08	Welch t	
+GSE69063 adult head trauma	T2 v healthy, unadjusted (HC3)	11	12	2.08308	1.77036	2.45104	9.39022e-19	OLS, HC3	
+GSE69063 adult head trauma	T2 v healthy, neutrophil-score adjusted	11	12	1.89254	1.60369	2.23342	4.37211e-14	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 0 v control	17	10	2.59815	2.00408	3.36833	6.59303e-08	Welch t	
+Hussain 2025 pediatric severe TBI	day 0 v control, unadjusted (HC3)	17	10	2.59815	2.00953	3.3592	3.23173e-13	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 0 v control, neutrophil-score adjusted	17	10	2.14461	1.39136	3.30566	0.000548089	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 0 v control, deconvolved-fraction adjusted	17	10	1.77484	0.885881	3.55585	0.105622	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 2 v control	17	10	3.0293	2.42563	3.7832	9.23358e-10	Welch t	
+Hussain 2025 pediatric severe TBI	day 2 v control, unadjusted (HC3)	17	10	3.0293	2.43399	3.7702	3.13533e-23	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 2 v control, neutrophil-score adjusted	17	10	2.91718	1.66203	5.1202	0.000191531	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 2 v control, deconvolved-fraction adjusted	17	10	1.80084	0.915511	3.5423	0.0883383	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 9 v control	9	10	1.81205	1.31231	2.5021	0.00147993	Welch t	
+Hussain 2025 pediatric severe TBI	day 9 v control, unadjusted (HC3)	9	10	1.81205	1.32691	2.47456	0.000184673	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 9 v control, neutrophil-score adjusted	9	10	1.61977	1.30212	2.01492	1.48912e-05	OLS, HC3	
+Hussain 2025 pediatric severe TBI	day 9 v control, deconvolved-fraction adjusted	9	10	0.998656	0.632718	1.57624	0.995393	OLS, HC3	
+GSE223245 TBI < 24 h	all severities v healthy, probe 1	12	4	1.51501	0.839163	2.73517	0.148939	Welch t	nqo2_clstr_189027_57_18
+GSE223245 TBI < 24 h	Mild v healthy, probe 1	4	4	0.74902	0.434861	1.29014	0.229918	Welch t	nqo2_clstr_189027_57_18
+GSE223245 TBI < 24 h	Moderate v healthy, probe 1	4	4	1.44824	0.844879	2.4825	0.133489	Welch t	nqo2_clstr_189027_57_18
+GSE223245 TBI < 24 h	Severe v healthy, probe 1	4	4	3.2056	1.57144	6.53914	0.00745443	Welch t	nqo2_clstr_189027_57_18
+GSE223245 TBI < 24 h	all severities v healthy, probe 2	12	4	1.96367	1.00798	3.82548	0.0477129	Welch t	nqo2_clstr_2845_8735_10
+GSE223245 TBI < 24 h	Mild v healthy, probe 2	4	4	0.812166	0.324587	2.03216	0.58417	Welch t	nqo2_clstr_2845_8735_10
+GSE223245 TBI < 24 h	Moderate v healthy, probe 2	4	4	2.71313	1.5621	4.71228	0.00664961	Welch t	nqo2_clstr_2845_8735_10
+GSE223245 TBI < 24 h	Severe v healthy, probe 2	4	4	3.43631	1.01924	11.5853	0.0477836	Welch t	nqo2_clstr_2845_8735_10
+GSE193952 career breachers	breachers v unexposed	15	14	1.50958	1.06547	2.13879	0.0226995	Welch t	
+GSE319802 retired athletes	retired contact-sport athletes v controls	57	8	1.23941	0.804366	1.90976	0.286329	Welch t	
+GSE171718 fracture with TBI	fracture + TBI v fracture alone	3	3	1.20367	0.500611	2.89411	0.588903	Welch t	
